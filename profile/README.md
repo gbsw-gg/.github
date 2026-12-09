@@ -29,7 +29,7 @@
       <a href="https://github.com/yihyle">
         <img src="https://github.com/yihyle.png?size=200" width="100" height="100" alt="HyeonSeok Lee GitHub 프로필" />
         <br />
-        <strong>HyeonSeok Lee</strong>
+        <strong>이현석</strong>
       </a>
       <br />
       프론트엔드
