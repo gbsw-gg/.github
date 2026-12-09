@@ -14,11 +14,37 @@
 
 ## 팀원
 
-| GitHub | 역할 |
-|---|---|
-| [hwnsng](https://github.com/hwnsng) | 프론트엔드 |
-| [yihyle](https://github.com/yihyle) | 프론트엔드 |
-| [KwonJH614](https://github.com/KwonJH614) | 백엔드 |
+<table>
+  <tr>
+    <td align="center" width="180">
+      <a href="https://github.com/hwnsng">
+        <img src="https://github.com/hwnsng.png?size=200" width="100" height="100" alt="김환성 GitHub 프로필" />
+        <br />
+        <strong>김환성</strong>
+      </a>
+      <br />
+      프론트엔드
+    </td>
+    <td align="center" width="180">
+      <a href="https://github.com/yihyle">
+        <img src="https://github.com/yihyle.png?size=200" width="100" height="100" alt="HyeonSeok Lee GitHub 프로필" />
+        <br />
+        <strong>HyeonSeok Lee</strong>
+      </a>
+      <br />
+      프론트엔드
+    </td>
+    <td align="center" width="180">
+      <a href="https://github.com/KwonJH614">
+        <img src="https://github.com/KwonJH614.png?size=200" width="100" height="100" alt="권재현 GitHub 프로필" />
+        <br />
+        <strong>권재현</strong>
+      </a>
+      <br />
+      백엔드
+    </td>
+  </tr>
+</table>
 
 ## 저장소
 
