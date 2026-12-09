@@ -50,7 +50,7 @@
 
 | 저장소 | 설명 |
 |---|---|
-| [gbsw.gg-Client](https://github.com/gbsw-gg/gbsw.gg-Client) | Next.js, React, TypeScript로 구현한 학생·도우미·관리자 화면 |
+| [gbsw.gg-client](https://github.com/gbsw-gg/gbsw.gg-Client) | Next.js, React, TypeScript로 구현한 학생·도우미·관리자 화면 |
 | [gbsw.gg-server](https://github.com/gbsw-gg/gbsw.gg-server) | 서비스 백엔드 API |
 
 프론트엔드 실행 방법과 화면 예시는 클라이언트 저장소의 README에서 확인할 수 있습니다.
